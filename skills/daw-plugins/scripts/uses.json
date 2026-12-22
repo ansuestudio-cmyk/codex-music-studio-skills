@@ -1,0 +1,331 @@
+[
+ [
+  "^pro-q 4",
+  "雕刻频谱或对冲突频段作动态衰减",
+  "https://prod.fabfilter.com/help/pro-q/using/dynamic-eq"
+ ],
+ [
+  "^pro-c 2",
+  "压缩和外部侧链闪避",
+  "https://prod.fabfilter.com/downloads/pdf/help/ffproc2-manual.pdf"
+ ],
+ [
+  "^pro-mb",
+  "按频段控制动态，外部触发低频让位",
+  "https://www.fabfilter.com/help/pro-mb/support/externalsidechaining"
+ ],
+ [
+  "^pro-l 2",
+  "最终限幅、真峰值检查"
+ ],
+ [
+  "^pro-g",
+  "门限或扩展，控制串音及停顿噪声"
+ ],
+ [
+  "^ozone 12",
+  "母带与分模块处理，优先独立母带工程",
+  "https://izotope.com/products/ozone-advanced"
+ ],
+ [
+  "^ozone 11",
+  "已有工程召回，母带模块"
+ ],
+ [
+  "^neutron 5",
+  "单轨及编组的均衡、动态与遮蔽处理，按模块选择",
+  "https://www.izotope.com/en/products/neutron/getting-started"
+ ],
+ [
+  "^minimeters",
+  "首选视听检查，时频、波形、响度与立体声",
+  "https://minimeters.app/"
+ ],
+ [
+  "psp metra",
+  "辅助查真峰值、LUFS、动态与相关度",
+  "https://www.pspaudioware.com/products/psp-metra"
+ ],
+ [
+  "^toniq",
+  "辅助识别音符与鼓，复核漏音和串轨",
+  "https://insektiq.com/manual"
+ ],
+ [
+  "^prism",
+  "音频转 MIDI 草稿",
+  "https://aurallysound.com/products/prism"
+ ],
+ [
+  "^neuralnote",
+  "音频转音符草稿"
+ ],
+ [
+  "songkey",
+  "调性、和弦与速度参考",
+  "https://www.hornetplugins.com/plugins/hornet-songkey-mk4/"
+ ],
+ [
+  "^nexus",
+  "按流派扩展包筛电子音乐预设",
+  "https://refx.com/nexus/"
+ ],
+ [
+  "^serum\\s*2\\s*fx",
+  "处理已有声音的效果版本"
+ ],
+ [
+  "^serum\\s*2",
+  "混合合成、波表与音色设计",
+  "https://xferrecords.com/products/serum-2"
+ ],
+ [
+  "^kontakt(?:\\s*\\d+)?$",
+  "采样乐器宿主，必须另选库和演奏法"
+ ],
+ [
+  "^pianoteq",
+  "物理建模键盘乐器，钢琴优先第 9 版",
+  "https://www.modartt.com/pianoteq_overview"
+ ],
+ [
+  "vienna synchron player",
+  "维也纳采样乐器播放器，检查库与话筒",
+  "https://www.vsl.co.at/synchron/series"
+ ],
+ [
+  "^crystalline",
+  "节奏同步的现代空间、闪避与特殊尾音",
+  "https://babyaud.io/docs/crystalline-manual"
+ ],
+ [
+  "^neoverb",
+  "混合多种空间并控制遮蔽",
+  "https://downloads.izotope.com/docs/neoverb/en/index.html"
+ ],
+ [
+  "seventh heaven",
+  "自然房间、大厅和板式空间，先检查资源",
+  "https://www.liquidsonics.com/software/seventh-heaven-professional/"
+ ],
+ [
+  "^reach",
+  "创意混响及多效果",
+  "https://sinuslabs.io/products/reach"
+ ],
+ [
+  "^supernova delay",
+  "延迟与回声，独立返回",
+  "https://nuroaudio.com/pages/supernova"
+ ],
+ [
+  "^supernova verb",
+  "人声、板式与创意混响",
+  "https://nuroaudio.com/pages/supernova"
+ ],
+ [
+  "^supernova",
+  "组合混响与延迟",
+  "https://nuroaudio.com/pages/supernova"
+ ],
+ [
+  "^synchron stage",
+  "管弦空间和舞台位置",
+  "https://www.vsl.co.at/manuals/synchron-stage-reverb/synchron-stage-reverb"
+ ],
+ [
+  "^learnreverb",
+  "根据源信号估计空间起点",
+  "https://www.sonible.com/products/learnreverb/"
+ ],
+ [
+  "^shaperbox",
+  "节奏包络、分频与创意处理",
+  "https://downloads.cableguys.com/Cableguys-ShaperBox-3-Manual.pdf"
+ ],
+ [
+  "kickstart",
+  "节拍抽吸或触发闪避",
+  "https://downloads.cableguys.com/Nicky-Romero-Kickstart-2-Manual.pdf"
+ ],
+ [
+  "^duck$",
+  "按触发信号让位",
+  "https://deviousmachines.com/manuals/Duck%20Manual.pdf"
+ ],
+ [
+  "trackspacer",
+  "侧链信号触发的频谱让位",
+  "https://www.wavesfactory.com/audio-plugins/manuals/Trackspacer-User-Manual.pdf"
+ ],
+ [
+  "grainferno",
+  "粒子合成器",
+  "https://babyaud.io/docs/grainferno-manual"
+ ],
+ [
+  "^bassrift",
+  "低频音色塑造",
+  "https://unitedplugins.com/bassrift"
+ ],
+ [
+  "telos",
+  "鼓组混音处理",
+  "https://blacksaltaudio.com/telos-drums/"
+ ],
+ [
+  "distiller",
+  "失真与滤波",
+  "https://diginoiz.com/distiller/"
+ ],
+ [
+  "optimus",
+  "母带候选",
+  "https://www.ssg-audio.com/optimus-official-user-manual"
+ ],
+ [
+  "p19 igloo",
+  "动态与染色",
+  "https://www.pulsarmodular.com/product/p19-igloo/"
+ ],
+ [
+  "^ample guitar|^heavier7strings|vg-sparkle",
+  "虚拟吉他，按琴型及奏法挑选"
+ ],
+ [
+  "^ample bass|modo bass",
+  "贝斯演奏与音色"
+ ],
+ [
+  "^archetype|heavierfx",
+  "吉他音箱与效果，配合干净 DI 信号"
+ ],
+ [
+  "ezdrummer",
+  "架子鼓音源与节奏"
+ ],
+ [
+  "^vital|^sylenth|^spire|^usynth|^cube",
+  "合成器及预设候选"
+ ],
+ [
+  "^truepianos|virtual pianist",
+  "键盘音源候选"
+ ],
+ [
+  "^chord generator|fluid chords",
+  "和弦与 MIDI 演奏"
+ ],
+ [
+  "^synthesizer v",
+  "合成人声与宿主联动"
+ ],
+ [
+  "^ace bridge",
+  "ACE Studio 连接与音频传输"
+ ],
+ [
+  "^beam",
+  "创意效果，按子模块核实"
+ ],
+ [
+  "^xvox|xrider|xpitch|^auto-tune|smartdeess",
+  "人声处理，按模块核实修音、动态与效果"
+ ],
+ [
+  "^xrack|^smart|^learn|ezmix",
+  "混音处理，按模块核实"
+ ],
+ [
+  "^headphone",
+  "监听校正，导出时移除"
+ ],
+ [
+  "^lfotool",
+  "调制、节奏包络与闪避"
+ ],
+ [
+  "^rc-20|^black box|sausagefattener",
+  "染色或饱和，等响度旁路比较"
+ ],
+ [
+  "^ott|^vott",
+  "强调多段动态对比，留意底噪和尾音"
+ ],
+ [
+  "^crispy clip",
+  "削峰与瞬态控制"
+ ],
+ [
+  "^auto-key",
+  "辅助辨识调性"
+ ],
+ [
+  "^pan knob|crave stereo",
+  "声像与立体声处理"
+ ],
+ [
+  "^tonalic",
+  "演奏素材与宿主联动"
+ ],
+ [
+  "vst2wdm|wdm2vst|midi-bridge",
+  "音频或 MIDI 路由桥接，按目标端口核对"
+ ],
+ [
+  "mic mod",
+  "人声话筒色彩模拟"
+ ],
+ [
+  "god particle|gem fuse",
+  "总线处理候选，先等响度比较"
+ ],
+ [
+  "cymatics vortex",
+  "低音处理候选，先核对版本"
+ ],
+ [
+  "endless smile",
+  "构建段落过渡和抬升"
+ ],
+ [
+  "goyo|^ns1|^pse ",
+  "人声清理和噪声控制候选"
+ ],
+ [
+  "m-clarity",
+  "动态频谱清理"
+ ],
+ [
+  "parallax",
+  "贝斯音色与失真处理"
+ ],
+ [
+  "dynassist",
+  "人声动态辅助"
+ ],
+ [
+  "mp-eq|^equalizer",
+  "频谱平衡"
+ ],
+ [
+  "chakra",
+  "按本机收藏列为染色候选"
+ ],
+ [
+  "ai-rack",
+  "组合效果，核对具体模块"
+ ],
+ [
+  "fl studio vsti",
+  "将 FL Studio 作为乐器连接其他宿主"
+ ],
+ [
+  "aeolus",
+  "建模管风琴候选"
+ ],
+ [
+  "kerovee",
+  "音高校正与特效"
+ ]
+]

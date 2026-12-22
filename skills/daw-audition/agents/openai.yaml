@@ -1,0 +1,4 @@
+interface:
+  display_name: "音频听辨与试奏"
+  short_description: "对照原混和重奏，检查漏音、错拍、切片串音和音色差异"
+  default_prompt: "用 $daw-audition 听听哪里不对，标出声部和拍位，改一项后重渲染复听。"

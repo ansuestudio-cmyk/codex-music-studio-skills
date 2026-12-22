@@ -1,0 +1,17 @@
+{
+  "ppq": 384,
+  "quarter_bpm": 96,
+  "meter": [4, 4],
+  "voices": {"Viola": [50, 64], "Violin": [60, 76]},
+  "max_step": 5,
+  "chords": [
+    {"ticks": 1536, "bass": 36, "melody": 76, "pcs": [0, 4, 7]},
+    {"ticks": 1536, "bass": 35, "melody": 74, "pcs": [7, 11, 2]},
+    {"ticks": 1536, "bass": 33, "melody": 72, "pcs": [9, 0, 4]},
+    {"ticks": 1536, "bass": 29, "melody": 77, "pcs": [5, 9, 0]},
+    {"ticks": 1536, "bass": 36, "melody": 76, "pcs": [0, 4, 7]},
+    {"ticks": 1536, "bass": 35, "melody": 74, "pcs": [7, 11, 2]},
+    {"ticks": 1536, "bass": 33, "melody": 72, "pcs": [9, 0, 4]},
+    {"ticks": 1536, "bass": 29, "melody": 77, "pcs": [5, 9, 0]}
+  ]
+}

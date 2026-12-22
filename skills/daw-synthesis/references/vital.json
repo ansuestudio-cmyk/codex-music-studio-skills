@@ -1,0 +1,60 @@
+{
+  "synth": "vital",
+  "fixed": {
+    "Oscillator 1 Phase Randomization": 0,
+    "Filter 1 Switch": 1
+  },
+  "search": {
+    "Envelope 1 Attack": [
+      0,
+      0.28
+    ],
+    "Envelope 1 Decay": [
+      0.2,
+      0.53
+    ],
+    "Envelope 1 Sustain": [
+      0,
+      0.9
+    ],
+    "Envelope 1 Release": [
+      0.13,
+      0.42
+    ],
+    "Filter 1 Cutoff": [
+      0.42,
+      0.86
+    ],
+    "Filter 1 Resonance": [
+      0.01,
+      0.5
+    ]
+  },
+  "initial": {
+    "Envelope 1 Attack": 0.08,
+    "Envelope 1 Decay": 0.44,
+    "Envelope 1 Sustain": 0.8,
+    "Envelope 1 Release": 0.21,
+    "Filter 1 Cutoff": 0.78,
+    "Filter 1 Resonance": 0.1
+  },
+  "budget": 114,
+  "fit": [
+    {
+      "file": "vital-reference.wav",
+      "key": 60,
+      "velocity": 91,
+      "hold": 0.55,
+      "seconds": 1.32
+    }
+  ],
+  "check": [
+    {
+      "file": "vital-check.wav",
+      "key": 67,
+      "velocity": 76,
+      "hold": 0.55,
+      "seconds": 1.32
+    }
+  ]
+}

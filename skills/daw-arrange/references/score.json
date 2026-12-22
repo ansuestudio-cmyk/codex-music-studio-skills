@@ -1,0 +1,11 @@
+{
+  "parts": [
+    {"name": "低音", "track": 1, "route": "0:1", "mono": true},
+    {"name": "中提琴", "track": 2, "route": "0:2", "mono": true, "range": [50, 64]},
+    {"name": "小提琴", "track": 3, "route": "0:3", "mono": true, "range": [60, 76]},
+    {"name": "旋律", "track": 4, "route": "0:4", "mono": true}
+  ],
+  "order": [["低音", "中提琴"], ["中提琴", "小提琴"], ["小提琴", "旋律"]],
+  "sections": {"第一遍": [1, 4], "第二遍": [5, 8]},
+  "compare": [["第一遍", "第二遍"]]
+}

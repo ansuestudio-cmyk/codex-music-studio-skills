@@ -1,0 +1,8 @@
+{
+  "voices": [
+    {"name": "钢琴", "plugin": "Pianoteq 9", "preset": "Grand A", "sources": ["1@0:1", "2@1:1"], "shared_controls": ["CC64"]},
+    {"name": "钢琴后段", "plugin": "Pianoteq 9", "preset": "Grand A", "sources": ["3@0:2"]},
+    {"name": "主奏主体", "plugin": "Serum 2", "preset": "Lead A", "sources": ["4@0:3"], "layer": "主奏"},
+    {"name": "主奏音头", "plugin": "Vital", "preset": "Pluck B", "sources": ["4@0:3"], "layer": "主奏"}
+  ]
+}

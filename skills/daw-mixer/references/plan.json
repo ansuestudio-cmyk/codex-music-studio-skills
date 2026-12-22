@@ -1,0 +1,64 @@
+{
+  "tracks": [
+    {
+      "name": "Kick",
+      "kind": "track",
+      "out": "Master",
+      "plugins": []
+    },
+    {
+      "name": "Bass",
+      "kind": "track",
+      "out": "Master",
+      "plugins": [
+        "Pro-C 2"
+      ]
+    },
+    {
+      "name": "Lead",
+      "kind": "track",
+      "out": "Music",
+      "plugins": [
+        "Trim"
+      ]
+    },
+    {
+      "name": "Music",
+      "kind": "bus",
+      "out": "Master",
+      "plugins": []
+    },
+    {
+      "name": "Chamber",
+      "kind": "return",
+      "out": "Master",
+      "plugins": [
+        "Neoverb"
+      ],
+      "wet": 1
+    }
+  ],
+  "sends": [
+    {
+      "from": "Lead",
+      "to": "Chamber",
+      "db": -15
+    }
+  ],
+  "sidechains": [
+    {
+      "from": "Kick",
+      "to": "Bass",
+      "plugin": "Pro-C 2",
+      "detector_only": true
+    }
+  ],
+  "automation": [
+    {
+      "kind": "plugin_parameter",
+      "track": "Lead",
+      "plugin": "Trim",
+      "parameter": "Gain"
+    }
+  ]
+}

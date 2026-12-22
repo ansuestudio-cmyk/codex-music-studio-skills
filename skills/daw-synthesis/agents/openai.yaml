@@ -1,0 +1,4 @@
+interface:
+  display_name: "合成器与音色复刻"
+  short_description: "比较干声、调节 Serum 2 或 Vital，换音区试听并核对预设召回"
+  default_prompt: "用 $daw-synthesis 分析参考里的合成器音色，重建可编辑补丁，比较实际乐句和另一音区。"

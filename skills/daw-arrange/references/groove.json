@@ -1,0 +1,17 @@
+{
+  "source": {"pickup_ticks": 0, "bars": [1, 2]},
+  "target": {"pickup_ticks": 0, "bars": [1, 2]},
+  "roles": [
+    {
+      "name": "Hat", "grid": 8, "min_hits": 2,
+      "source": {"track": 1, "route": "0:10", "only": [42]},
+      "target": {"track": 1, "route": "0:10", "only": [42]},
+      "timing": 0.75, "velocity": 0.5, "duration": 0.5, "lock_slots": [0]
+    },
+    {
+      "name": "Kick", "grid": 8,
+      "source": {"track": 2, "route": "0:10", "only": [36]},
+      "timing": 0, "velocity": 0.5, "duration": 0
+    }
+  ]
+}

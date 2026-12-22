@@ -1,0 +1,4 @@
+interface:
+  display_name: "音源与预设"
+  short_description: "按曲风、声部和演奏法查本机音源，核对工程里实际用了哪些插件"
+  default_prompt: "用 $daw-instruments 按乐句试选钢琴和弦乐，核对实际发声的音源、补丁和重开后的可编辑轨。"

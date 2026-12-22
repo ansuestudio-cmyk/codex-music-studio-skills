@@ -1,0 +1,42 @@
+# Python and development tools
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.idea/
+.vscode/
+.serena/
+Thumbs.db
+.DS_Store
+
+# Local settings, scan results and builds
+.env
+.env.*
+.codex/
+roots.json
+vst-roots.json
+vst-scan.json
+instruments-v1.json
+dist/
+build/
+demo-output/
+*.log
+
+# Keep projects, renders and third-party binaries out of commits
+*.flp
+*.mid
+*.midi
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.vst3
+*.vstpreset
+*.dll
+*.exe
+*.nki
+*.fxp
+*.serumpreset
+*.zip

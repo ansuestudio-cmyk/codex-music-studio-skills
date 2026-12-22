@@ -1,0 +1,4 @@
+interface:
+  display_name: "混音与母带"
+  short_description: "按曲风搭建调音台、选择混响与发送，分开检查混音和母带处理"
+  default_prompt: "用 $daw-mixer 完成分轨混音和母带，等响度复听并核对同一可编辑工程的导出。"

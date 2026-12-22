@@ -1,0 +1,4 @@
+interface:
+  display_name: "编曲与配器"
+  short_description: "逐句核对扒带，按音色分全曲样式，实做分轨混音和母带"
+  default_prompt: "用 $daw-arrange 对照原曲逐句重奏，按音色分组，做完混音和独立母带，交付同一可编辑工程与试听。"

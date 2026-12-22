@@ -1,0 +1,44 @@
+{
+  "name": "music-studio",
+  "version": "1.6.4",
+  "description": "音乐制作、扒带复刻与可编辑工程交付。逐句核对原曲和重奏，筛选干净切片，按音色分组，实做分轨混音和独立母带。",
+  "author": {
+    "name": "Codex Music Studio Skills"
+  },
+  "keywords": [
+    "fl-studio",
+    "flp",
+    "midi",
+    "编曲",
+    "动机发展",
+    "律动",
+    "音色复刻",
+    "Serum 2",
+    "Vital",
+    "音色",
+    "daw",
+    "vst3",
+    "混音",
+    "母带",
+    "音频理解",
+    "AI 底噪",
+    "音源选型",
+    "音乐制作",
+    "交响乐",
+    "管弦配器"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Music Studio Skills",
+    "shortDescription": "逐句扒带、试奏音色、按组编曲，做到混音和母带",
+    "longDescription": "用原曲、MIDI 和重奏定位疑似错音与节奏偏差，排查切片串音和断尾。听音头、动态与整句，换音区验证预设。FL Studio 每个音色组使用一个全曲 Pattern，叠音同组，播放列表分行，混音台对应分组。成曲逐组听旁路，独立做母带，重开同一可编辑工程复核。",
+    "developerName": "Codex Music Studio Skills",
+    "category": "Productivity",
+    "brandColor": "#F57C30",
+    "defaultPrompt": [
+      "按参考曲逐句扒带，核对重奏，分组整理工程，做完混音和母带",
+      "检查这几个切片的串音和尾音，换音区、换乐句试听音色",
+      "逐组听原声和处理旁路，做好混音并从同一工程导出独立母带"
+    ]
+  }
+}

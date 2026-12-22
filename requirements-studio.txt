@@ -1,0 +1,12 @@
+-r requirements.txt
+# VST3 rendering and preset parsing
+pedalboard==0.9.26
+cbor2==6.3.0
+zstandard
+# Windows host inspection and meter capture
+psutil
+pywin32; sys_platform == "win32"
+Pillow
+# Local PDF and HTML manuals
+pypdf
+beautifulsoup4

@@ -1,0 +1,4 @@
+interface:
+  display_name: "本机插件与使用记录"
+  short_description: "跨宿主盘点 VST 插件，核对具体用途，结合工程记录和个人习惯选用"
+  default_prompt: "用 $daw-plugins 查看本机 VST 插件和相关使用痕迹，再为这首歌挑选合适的工具。"

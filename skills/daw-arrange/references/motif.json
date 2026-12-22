@@ -1,0 +1,32 @@
+{
+  "ppq": 384,
+  "quarter_bpm": 100,
+  "meter": [4, 4],
+  "accents": [0, 768],
+  "range": [59, 76],
+  "max_step": 7,
+  "scale": [0, 2, 4, 5, 7, 9, 11],
+  "chords": [
+    {"ticks": 1536, "pcs": [0, 4, 7]},
+    {"ticks": 1536, "pcs": [2, 5, 9]},
+    {"ticks": 1536, "pcs": [7, 11, 2, 5]},
+    {"ticks": 1536, "pcs": [0, 4, 7]}
+  ],
+  "source": {
+    "notes": [
+      [0, 170, 64, 91],
+      [192, 172, 67, 77],
+      [384, 276, 69, 84],
+      [768, 168, 72, 88],
+      [960, 172, 69, 76],
+      [1152, 282, 67, 74]
+    ]
+  },
+  "phrases": [
+    {"at": 0, "mode": "statement"},
+    {"at": 1536, "mode": "sequence", "shift": 2},
+    {"at": 3072, "mode": "fragment", "take": [0, 4], "ratio": [1, 2], "shift": -2},
+    {"at": 3840, "mode": "fragment", "take": [0, 3], "ratio": [1, 2], "shift": -2},
+    {"at": 4608, "mode": "answer", "head": 2, "ending": [64, 62, 60], "hold_ticks": 348}
+  ]
+}
