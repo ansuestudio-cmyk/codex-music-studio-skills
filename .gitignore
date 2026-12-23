@@ -40,3 +40,4 @@ demo-output/
 *.fxp
 *.serumpreset
 *.zip
+!media/slavonic-march.mp3
