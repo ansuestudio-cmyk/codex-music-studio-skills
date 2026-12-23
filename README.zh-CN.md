@@ -14,9 +14,9 @@
 
 **这段视频展示了 Codex 如何对 Suno AI 生成的音频进行扒带。** 第一段是 Suno AI 原曲，第二、三段分别是 Codex 未使用和使用 Codex Music Studio Skills 时的扒带重奏。
 
-[![播放三组对照视频 · 2 分 29 秒](media/comparison-white.jpg)](media/comparison-white.mp4)
+[![▶ 播放三组对照视频 · 2 分 29 秒](media/comparison-white.jpg)](https://ansuestudio-cmyk.github.io/codex-music-studio-skills/)
 
-[播放三组对照视频 · 2 分 29 秒](media/comparison-white.mp4)
+[▶ 播放三组对照视频 · 2 分 29 秒](https://ansuestudio-cmyk.github.io/codex-music-studio-skills/)
 
 | 01 · Suno AI 原曲 | 02 · 未使用插件 | 03 · 使用 Codex Music Studio Skills |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@
 
 我觉得 Codex 在 FL Studio 里把调音台设置得很专业。最终的混音听起来还有些不尽如人意的地方，但就这次编曲测试而言，整体效果已经达到了我的预期。
 
-[试听 GPT-6.3 Astra 编曲测试](media/slavonic-march.mp3) · 10 分 10 秒 · 立体声
+[▶ 试听 GPT-6.3 Astra 编曲测试](https://ansuestudio-cmyk.github.io/codex-music-studio-skills/#audio) · 10 分 10 秒 · 立体声
 
 **这就是我第一次拿到的版本。** 我只用一段话告诉 Codex 想要什么，它就完成了整首编曲。中途我没有追加指令，也没有让它反复修改。
 
